@@ -1,0 +1,11 @@
+/videos /#/videos 302
+/videos/ /#/videos 302
+/ /index.html 200
+/faq /faq/index.html 200
+/faq/ /faq/index.html 200
+/services/electric-gates /services/electric-gates/index.html 200
+/services/electric-gates/ /services/electric-gates/index.html 200
+/services/railings /services/railings/index.html 200
+/services/railings/ /services/railings/index.html 200
+/services/fences /services/fences/index.html 200
+/services/fences/ /services/fences/index.html 200

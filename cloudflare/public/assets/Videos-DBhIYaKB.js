@@ -1,0 +1,1 @@
+import{j as s,P as i}from"./index-CUHX1Djz.js";function t(){return s.jsx("div",{className:"min-h-[65vh] bg-ink-50 pb-28 pt-4 dark:bg-ink-950 sm:pt-8",children:s.jsx("div",{className:"container mx-auto px-4 sm:px-6 lg:px-8",children:s.jsx(i,{standalone:!0})})})}export{t as Videos};
